@@ -10,7 +10,8 @@ angle profiles, perforated sheet and steel rack rails.
 | Left, cool | Aigis, Olymp | Produce little heat |
 | Right, warm | Talos, Thoth | Thoth produces most of the heat |
 
-> **To do:** final outer dimensions and the cut list as built.
+Both bays are built to the [10-inch rack standard](#the-10-inch-standard), so
+standard 10-inch parts fit. A more detailed description will follow.
 
 ## Before
 
