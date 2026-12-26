@@ -97,3 +97,8 @@ These apps run on the server but are not part of it. Most have their own reposit
 - No open security findings. They are tracked privately until fixed.
 - Remove location data from photos before committing.
 - English, simple sentences, at most 250 lines per file.
+
+## Copyright
+
+© 2026 Noah Rolli. All rights reserved. The documentation is public so that
+you can read it. Please ask me before you copy or reuse it.
