@@ -13,7 +13,7 @@ Four devices run around the clock. Each has a name from mythology and one job.
 | Name | In plain words | Hardware |
 |---|---|---|
 | [Aigis](docs/nodes/aigis.md) | **Router and firewall.** Separates the networks and lets me in from outside through a VPN | Ubiquiti UniFi Cloud Gateway Ultra, Wi-Fi: UniFi U7 Lite |
-| [Olymp](docs/nodes/olymp.md) | **Main server.** Runs my own apps and stores their data | Lenovo ThinkCentre M920q, 256 GB NVMe SSD |
+| [Olymp](docs/nodes/olymp.md) | **Main server.** Runs my own apps and stores their data | Lenovo ThinkCentre M920q, Intel Core i5-9500T, 16 GB, 256 GB NVMe SSD |
 | [Thoth](docs/nodes/thoth.md) | **AI computer.** Runs the language models and understands speech | GMKtec EVO-X2, AMD Ryzen AI Max+ 395, 64 GB shared memory |
 | [Talos](docs/nodes/talos.md) | **Smart home controller.** Switches the lights and drives the wall panel | Raspberry Pi 5, 8 GB, Sonoff ZBDongle-E for Zigbee |
 

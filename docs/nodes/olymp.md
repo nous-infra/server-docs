@@ -5,6 +5,8 @@ Main server: runs the apps and stores their data.
 | | |
 |---|---|
 | Hardware | Lenovo ThinkCentre M920q |
+| Processor | Intel Core i5-9500T |
+| Memory | 16 GB |
 | System | Ubuntu Server 24.04 LTS |
 | System disk | 256 GB NVMe, LUKS-encrypted |
 | Data disk | Tresor: Samsung T7 Shield 1 TB, LUKS-encrypted |
