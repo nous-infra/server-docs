@@ -1,8 +1,11 @@
 # Thoth – AI Inference
 
+AI computer: runs language models and speech recognition at home.
+
 | | |
 |---|---|
-| Hardware | GMKtec EVO-X2, Ryzen AI Max+ 395 |
+| Hardware | GMKtec EVO-X2 |
+| Processor | AMD Ryzen AI Max+ 395 with Radeon 8060S graphics |
 | Memory | 64 GB, shared between CPU and GPU |
 | Cooling | External fan on a smart plug |
 

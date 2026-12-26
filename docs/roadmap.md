@@ -11,6 +11,7 @@
 
 - [ ] ReSpeaker XVF3800 microphones for kitchen and living room
 - [ ] Kedalion, the personal agent
+- [ ] Daedalus: sample apartment, then a public version
 - [ ] Confirmation on the phone for sensitive data
 - [ ] Presence detection with radar sensors
 - [ ] Second, larger wall panel

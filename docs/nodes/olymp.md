@@ -1,5 +1,7 @@
 # Olymp – Services
 
+Main server: runs the apps and stores their data.
+
 | | |
 |---|---|
 | Hardware | Lenovo ThinkCentre M920q |

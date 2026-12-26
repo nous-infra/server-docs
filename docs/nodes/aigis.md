@@ -1,9 +1,11 @@
 # Aigis – Gateway
 
+Router and firewall of the home network.
+
 | | |
 |---|---|
-| Hardware | UniFi Cloud Gateway Ultra |
-| Access point | UniFi U7 Lite |
+| Hardware | Ubiquiti UniFi Cloud Gateway Ultra |
+| Access point | Ubiquiti UniFi U7 Lite |
 | Upstream | ISP router in front of the gateway |
 
 ## Role

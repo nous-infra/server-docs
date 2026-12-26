@@ -1,5 +1,7 @@
 # Talos – Smart Home
 
+Smart home controller: lights, voice commands and the wall panel.
+
 | | |
 |---|---|
 | Hardware | Raspberry Pi 5, 8 GB |
@@ -37,7 +39,4 @@ Talos stays a normal Linux machine like the other nodes.
 
 ## Wall panel
 
-The touch display hangs on the wall and shows a start page with one tile per
-app. The photo shows an early version from December 2026.
-
-![Wall panel with the start page](../../images/wall-panel.jpg)
+Talos also drives the touch screen on the wall. See [Wall panel](../wall-panel.md).
