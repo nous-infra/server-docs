@@ -1,0 +1,36 @@
+# Thoth – AI Inference
+
+| | |
+|---|---|
+| Hardware | GMKtec EVO-X2, Ryzen AI Max+ 395 |
+| Memory | 64 GB, shared between CPU and GPU |
+| Cooling | External fan on a smart plug |
+
+## Role
+
+All AI models run here, so no voice recording or question leaves the house.
+
+| Service | Purpose |
+|---|---|
+| Ollama, `gemma4:26b` | Main language model |
+| Ollama, `bge-m3` | Embeddings for document search |
+| Whisper, `medium-int8` | Speech to text for live commands |
+| Whisper, `large-v3` | Exact transcripts, at night or on request |
+| Piper, `en_GB-alan-medium` | Text to speech |
+
+## Memory for the GPU
+
+The BIOS reserves only the 2 GB minimum for graphics. The GPU takes the rest
+from shared memory when it needs it. Kernel parameters:
+
+```text
+amd_iommu=off ttm.pages_limit=16777216
+```
+
+## Fan control
+
+1. Thoth sends its CPU temperature to Home Assistant over MQTT.
+2. Home Assistant switches the fan on at 60 °C and off at 55 °C.
+3. The Nous dashboard shows the state and explains why the fan is running.
+
+The gap of 5 °C stops the fan from switching on and off all the time.
