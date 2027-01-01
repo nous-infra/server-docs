@@ -37,9 +37,25 @@ flowchart LR
 - **Voice:** "open Nous" or "open Pallas" switches the app
 - **Screensaver:** appears after five minutes; the screen turns off only on command
 - **Mute button:** turns off the microphones of all voice assistants at once
+- **Metis status:** shows on every page whether Metis is listening, thinking or speaking
+
+## Lock
+
+A button locks the panel. It also locks by itself when my phone leaves the home
+Wi-Fi.
+
+| Unlocked with | Opens |
+|---|---|
+| PIN | Lights, music and the 3D apartment |
+| Face ID on the phone | Also Pallas, Nous, Skylla and the voice journal, without typing passwords |
+
+The lock is a service on Olymp called Kleis. Caddy asks it before it lets the
+panel into a protected app, so getting around the lock screen is not enough.
+If Kleis does not answer, the panel counts as locked.
 
 ## Security
 
 - The browser runs under its own user with few rights.
 - Home Assistant uses a separate, restricted account on this screen.
-- Pallas, Nous and Daedalus ask for their own login.
+- Pallas, Nous, Daedalus and Skylla have their own login. After Face ID the panel
+  is signed in to them for seven days.

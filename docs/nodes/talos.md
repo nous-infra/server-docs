@@ -18,6 +18,7 @@ Smart home controller: lights, voice commands and the wall panel.
 | Zigbee2MQTT | Connects lamps and plugs |
 | Music Assistant | Music on the self-built streamer Orpheus |
 | `metis` | Correction service for voice commands |
+| SearXNG | Web search for Metis, reachable on this machine only |
 | ESPHome | Firmware for the voice satellites |
 | Kiosk panel | Start page for all apps on the touch display |
 

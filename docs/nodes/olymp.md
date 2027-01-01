@@ -23,6 +23,7 @@ and forwards each subdomain to the right container.
 | `olymp-dashboard` | Nous dashboard |
 | `pallas` | Pallas |
 | `daedalus` | 3D twin of the apartment, voice journal |
+| `kleis` | Lock for the wall panel, approvals on the phone |
 
 ## Setup, in short
 

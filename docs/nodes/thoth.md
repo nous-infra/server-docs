@@ -11,7 +11,8 @@ AI computer: runs language models and speech recognition at home.
 
 ## Role
 
-All AI models run here, so no voice recording or question leaves the house.
+All AI models run here. Voice recordings, camera images and questions stay in the
+house; only the words of a [web search](../services.md#web-search-by-voice) go out.
 
 | Service | Purpose |
 |---|---|
@@ -19,7 +20,9 @@ All AI models run here, so no voice recording or question leaves the house.
 | Ollama, `bge-m3` | Embeddings for document search |
 | Whisper, `medium-int8` | Speech to text for live commands |
 | Whisper, `large-v3` | Exact transcripts, at night or on request |
-| Piper, `en_GB-alan-medium` | Text to speech |
+| Kokoro | Text to speech, the voice of Metis |
+| Piper | Text to speech, in reserve |
+| Argos | Recognises faces and objects for the robot arm, runs on the processor |
 
 ## Memory for the GPU
 

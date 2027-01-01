@@ -12,7 +12,7 @@
 - [ ] ReSpeaker XVF3800 microphones for kitchen and living room
 - [ ] Kedalion, the personal agent
 - [ ] Daedalus: sample apartment, then a public version
-- [ ] Confirmation on the phone for sensitive data
+- [ ] Confirmation on the phone for the journal as well
 - [ ] Presence detection with radar sensors
 - [ ] Second, larger wall panel
 
@@ -25,3 +25,7 @@
 - [x] All apps behind HTTPS, app ports closed (December 2026)
 - [x] Nous dashboard with Thoth and Talos (December 2026)
 - [x] Encrypted nightly backups to Thoth, restore tested (December 2026)
+- [x] Wall panel lock with approval by Face ID on the phone (December 2026)
+- [x] Robot arm Skylla on its own Raspberry Pi, Argos as a service on Thoth (December 2026)
+- [x] Metis: conversations, new voice, web search on request (January 2027)
+- [x] Live position of the robot arm in Daedalus (January 2027)

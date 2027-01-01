@@ -2,7 +2,7 @@
 
 | Network | Used by | Rule |
 |---|---|---|
-| Main | Olymp, Thoth, Talos, own devices | Trusted, but every node has its own firewall |
+| Main | Olymp, Thoth, Talos, Skylla, own devices | Trusted, but every node has its own firewall |
 | IoT (VLAN 20) | Voice satellites | Separate; reaches only what it needs |
 | Guests | Visitors | Separate |
 | VPN | Phone and laptop away from home | WireGuard, ends on Aigis |

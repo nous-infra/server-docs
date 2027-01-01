@@ -8,7 +8,7 @@ is exposed to the internet; remote access works through WireGuard only.
 
 ## The machines
 
-Four devices run around the clock. Each has a name from mythology and one job.
+Five devices run around the clock. Each has a name from mythology and one job.
 
 | Name | In plain words | Hardware |
 |---|---|---|
@@ -16,6 +16,7 @@ Four devices run around the clock. Each has a name from mythology and one job.
 | [Olymp](docs/nodes/olymp.md) | **Main server.** Runs my own apps and stores their data | Lenovo ThinkCentre M920q, Intel Core i5-9500T, 16 GB, 256 GB NVMe SSD |
 | [Thoth](docs/nodes/thoth.md) | **AI computer.** Runs the language models and understands speech | GMKtec EVO-X2, AMD Ryzen AI Max+ 395, 64 GB shared memory |
 | [Talos](docs/nodes/talos.md) | **Smart home controller.** Switches the lights and drives the wall panel | Raspberry Pi 5, 8 GB, Sonoff ZBDongle-E for Zigbee |
+| [Skylla](docs/nodes/skylla.md) | **Robot arm controller.** Moves the arm on my desk and reads its two cameras | Raspberry Pi 5, 4 GB, SO-101 robot arm |
 
 **Tresor** is the encrypted external SSD on Olymp that holds the app data
 (Samsung T7 Shield, 1 TB).
@@ -32,6 +33,7 @@ flowchart TB
     aigis --> olymp["<b>Olymp</b><br/>Main server: apps and data<br/><i>Lenovo ThinkCentre M920q</i>"]
     aigis --> thoth["<b>Thoth</b><br/>AI: language models, speech<br/><i>GMKtec EVO-X2</i>"]
     aigis --> talos["<b>Talos</b><br/>Smart home controller<br/><i>Raspberry Pi 5</i>"]
+    aigis --> skylla["<b>Skylla</b><br/>Robot arm controller<br/><i>Raspberry Pi 5</i>"]
     aigis --> iot["<b>IoT network</b><br/>Voice assistants,<br/>kept separate"]
     talos --- panel["<b>Wall panel</b><br/>Touch screen for all apps<br/><i>Minix SF10T</i>"]
     olymp --- tresor[("<b>Tresor</b><br/>Encrypted SSD<br/><i>Samsung T7 Shield</i>")]
@@ -43,10 +45,10 @@ flowchart TB
 
 | Area | Programs |
 |---|---|
-| Own apps | [Pallas](https://github.com/NoahRolli/pallas), [Metis](https://github.com/NoahRolli/metis), [Nous dashboard](https://github.com/NoahRolli/olymp), Daedalus |
-| AI | [Ollama](https://ollama.com), [Whisper](https://github.com/OHF-Voice/wyoming-faster-whisper), [Piper](https://github.com/OHF-Voice/wyoming-piper) |
+| Own apps | [Pallas](https://github.com/NoahRolli/pallas), [Metis](https://github.com/NoahRolli/metis), [Nous dashboard](https://github.com/NoahRolli/olymp), [Skylla](https://github.com/NoahRolli/skylla), Daedalus, Kleis |
+| AI | [Ollama](https://ollama.com), [Whisper](https://github.com/OHF-Voice/wyoming-faster-whisper), [Kokoro](https://github.com/remsky/Kokoro-FastAPI), [Piper](https://github.com/OHF-Voice/wyoming-piper), [Argos](https://github.com/NoahRolli/argos) |
 | Smart home | [Home Assistant](https://www.home-assistant.io), [Zigbee2MQTT](https://www.zigbee2mqtt.io), [Mosquitto](https://mosquitto.org), [Music Assistant](https://www.music-assistant.io), [ESPHome](https://esphome.io) |
-| Infrastructure | [Caddy](https://caddyserver.com), [ntfy](https://ntfy.sh), [Docker](https://www.docker.com), [WireGuard](https://www.wireguard.com) |
+| Infrastructure | [Caddy](https://caddyserver.com), [ntfy](https://ntfy.sh), [SearXNG](https://docs.searxng.org), [Docker](https://www.docker.com), [WireGuard](https://www.wireguard.com) |
 
 The full list, with the node each program runs on, is in
 [Services](docs/services.md).
@@ -71,7 +73,10 @@ These apps run on the server but are not part of it. Most have their own reposit
 | [Pallas](https://github.com/NoahRolli/pallas) | Personal knowledge management with local AI |
 | [Metis](https://github.com/NoahRolli/metis) | Local voice assistant |
 | [Nous dashboard](https://github.com/NoahRolli/olymp) | Status of all nodes in one place |
+| [Skylla](https://github.com/NoahRolli/skylla) | Control panel for the robot arm |
+| [Argos](https://github.com/NoahRolli/argos) | Image recognition for the robot arm |
 | Kedalion | Personal agent, in development |
+| Kleis | Lock for the wall panel, private |
 | Daedalus | 3D twin of the apartment, [private for security reasons](docs/services.md#why-daedalus-is-private) |
 
 ## What the names mean
@@ -88,6 +93,9 @@ These apps run on the server but are not part of it. Most have their own reposit
 | Metis | Goddess of wise counsel | Voice assistant |
 | Daedalus | Master builder of the labyrinth | 3D model of the apartment |
 | Orpheus | Musician whose songs moved stones | Music streamer |
+| Skylla | Sea monster with many long necks | Robot arm |
+| Argos | Another name of the giant who sees everything | Image recognition |
+| Kleis | Greek for bolt or key | Panel lock |
 | Kedalion | Guide who sat on blind Orion's shoulders | Personal agent |
 
 ## Rules for this repository
