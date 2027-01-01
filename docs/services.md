@@ -9,7 +9,7 @@ run in Docker.
 |---|---|---|
 | [Nous dashboard](https://github.com/NoahRolli/olymp) | Olymp | Status of all nodes |
 | [Pallas](https://github.com/NoahRolli/pallas) | Olymp | Knowledge, notes, encrypted journal |
-| Daedalus ([private](#why-daedalus-is-private)) | Olymp | 3D twin of the apartment with live lamps, windows and robot arm, voice command journal |
+| [Daedalus](https://github.com/NoahRolli/daedalus) | Olymp | 3D twin of the apartment with live lamps, windows and robot arm, voice command journal |
 | Kleis | Olymp | [Lock for the wall panel](wall-panel.md#lock), approval by Face ID on the phone |
 | [Metis](https://github.com/NoahRolli/metis) | Talos | Corrects and runs voice commands, holds conversations |
 | [Skylla](https://github.com/NoahRolli/skylla) | Skylla | Control panel for the robot arm |
@@ -20,19 +20,17 @@ run in Docker.
 | Nous backup | All | [Encrypted nightly backups](operations.md#backups), systemd timer |
 | Kedalion | Olymp | Personal agent, in development |
 
-### Why Daedalus is private
+### How Daedalus stays private
 
-Daedalus contains the real floor plan of my apartment and the position of the
-devices in it. For security reasons it stays private until further notice.
+The real floor plan of my apartment and the position of the devices in it are
+not public. The code is, because the two are kept apart:
 
-Before it can be published:
-
-1. Create a sample apartment with invented rooms and devices.
-2. Move the real floor plan out of the code, so that it exists only on the
-   server.
-3. Start the public repository with a fresh history that never contained the
+1. The public repository only contains an invented flat. All pictures show it.
+2. The real model is a separate file on the encrypted Tresor.
+3. The public repository started with a fresh history that never contained the
    real data.
-4. Take screenshots of the sample apartment only.
+4. A script runs before every deployment and stops if something from the real
+   apartment appears in the code.
 
 ## Open source
 

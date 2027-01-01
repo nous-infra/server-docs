@@ -11,7 +11,6 @@
 
 - [ ] ReSpeaker XVF3800 microphones for kitchen and living room
 - [ ] Kedalion, the personal agent
-- [ ] Daedalus: sample apartment, then a public version
 - [ ] Confirmation on the phone for the journal as well
 - [ ] Presence detection with radar sensors
 - [ ] Second, larger wall panel
@@ -29,3 +28,4 @@
 - [x] Robot arm Skylla on its own Raspberry Pi, Argos as a service on Thoth (December 2026)
 - [x] Metis: conversations, new voice, web search on request (January 2027)
 - [x] Live position of the robot arm in Daedalus (January 2027)
+- [x] Daedalus: sample apartment and public version (January 2027)

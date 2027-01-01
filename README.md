@@ -45,7 +45,7 @@ flowchart TB
 
 | Area | Programs |
 |---|---|
-| Own apps | [Pallas](https://github.com/NoahRolli/pallas), [Metis](https://github.com/NoahRolli/metis), [Nous dashboard](https://github.com/NoahRolli/olymp), [Skylla](https://github.com/NoahRolli/skylla), Daedalus, Kleis |
+| Own apps | [Pallas](https://github.com/NoahRolli/pallas), [Metis](https://github.com/NoahRolli/metis), [Nous dashboard](https://github.com/NoahRolli/olymp), [Skylla](https://github.com/NoahRolli/skylla), [Daedalus](https://github.com/NoahRolli/daedalus), Kleis |
 | AI | [Ollama](https://ollama.com), [Whisper](https://github.com/OHF-Voice/wyoming-faster-whisper), [Kokoro](https://github.com/remsky/Kokoro-FastAPI), [Piper](https://github.com/OHF-Voice/wyoming-piper), [Argos](https://github.com/NoahRolli/argos) |
 | Smart home | [Home Assistant](https://www.home-assistant.io), [Zigbee2MQTT](https://www.zigbee2mqtt.io), [Mosquitto](https://mosquitto.org), [Music Assistant](https://www.music-assistant.io), [ESPHome](https://esphome.io) |
 | Infrastructure | [Caddy](https://caddyserver.com), [ntfy](https://ntfy.sh), [SearXNG](https://docs.searxng.org), [Docker](https://www.docker.com), [WireGuard](https://www.wireguard.com) |
@@ -75,9 +75,9 @@ These apps run on the server but are not part of it. Most have their own reposit
 | [Nous dashboard](https://github.com/NoahRolli/olymp) | Status of all nodes in one place |
 | [Skylla](https://github.com/NoahRolli/skylla) | Control panel for the robot arm |
 | [Argos](https://github.com/NoahRolli/argos) | Image recognition for the robot arm |
+| [Daedalus](https://github.com/NoahRolli/daedalus) | Live 3D twin of the apartment, shown with an invented flat |
 | Kedalion | Personal agent, in development |
 | Kleis | Lock for the wall panel, private |
-| Daedalus | 3D twin of the apartment, [private for security reasons](docs/services.md#why-daedalus-is-private) |
 
 ## What the names mean
 
